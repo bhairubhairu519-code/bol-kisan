@@ -1,5 +1,5 @@
 const assert = require("assert");
-const { answer, newState } = require("../public/logic.js");
+const { answer, newState } = require("./logic.js");
 
 let r = answer(newState(), "cotton price", "en");
 assert.strictEqual(r.reply, "Which district?");
