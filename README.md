@@ -17,4 +17,4 @@ No API keys, .env file or environment variables are needed.
 - Spoken output depends on the voices installed on the device.
 
 ## Test
-    node test/logic.test.js
+    node logic.test.js
