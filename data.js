@@ -10,7 +10,7 @@ const DISTRICTS = {
   guntur: { names: { en: "Guntur", hi: "गुंटूर", te: "గుంటూరు" }, words: ["guntur", "गुंटूर", "గుంటూరు"] },
   warangal: { names: { en: "Warangal", hi: "वारंगल", te: "వరంగల్" }, words: ["warangal", "वारंगल", "వరంగల్"] },
   kurnool: { names: { en: "Kurnool", hi: "कुरनूल", te: "కర్నూలు" }, words: ["kurnool", "कुरनूल", "కర్నూలు"] },
-  nalgonda: { names: { en: "Nalgonda", hi: "नलगोंडा", te: "నల్గొండ" }, words: ["nalgonda", "नलगोंडा", "నల్గొండ", "నల్లగొండ"] },
+  nalgonda: { names: { en: "Nalgonda", hi: "नालगोंडा", te: "నల్గొండ" }, words: ["nalgonda",  "नालगोंडा", "నల్గొండ", "నల్లగొండ"] },
 };
 
 // Rupees per quintal (sample values)
