@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="te">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bol Kisan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Bol Kisan</h1>
+    <p class="badge">Sample data only · నమూనా సమాచారం · नमूना जानकारी</p>
+    <nav aria-label="Language">
+      <button data-lang="te">తెలుగు</button>
+      <button data-lang="hi">हिन्दी</button>
+      <button data-lang="en">English</button>
+    </nav>
+    <button id="mic" aria-label="Ask by voice">🎤</button>
+    <p id="status" role="status"></p>
+    <p id="question"></p>
+    <p id="answer" aria-live="polite"></p>
+    <div class="actions">
+      <button id="repeat"></button>
+      <button id="slower"></button>
+    </div>
+  </main>
+  <script src="data.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
